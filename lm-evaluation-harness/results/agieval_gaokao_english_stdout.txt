@@ -1,0 +1,6 @@
+hf (pretrained=/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/requant_model_nf4-13), gen_kwargs: (None), limit: None, num_fewshot: 3, batch_size: 1
+|        Tasks         |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|----------------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|agieval_gaokao_english|      1|none  |     3|acc     |↑  |0.2876|±  |0.0259|
+|                      |       |none  |     3|acc_norm|↑  |0.2876|±  |0.0259|
+

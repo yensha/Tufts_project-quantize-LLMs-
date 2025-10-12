@@ -1,0 +1,20 @@
+{
+  "_from_model_config": true,
+  "assistant_confidence_threshold": 0.4,
+  "assistant_early_exit": null,
+  "assistant_lookbehind": 10,
+  "bos_token_id": 128000,
+  "compile_config": null,
+  "disable_compile": false,
+  "do_sample": true,
+  "eos_token_id": 128001,
+  "is_assistant": false,
+  "num_assistant_tokens": 20,
+  "num_assistant_tokens_schedule": "constant",
+  "prefill_chunk_size": null,
+  "return_legacy_cache": null,
+  "target_lookbehind": 10,
+  "temperature": 0.6,
+  "top_p": 0.9,
+  "transformers_version": "4.44.1"
+}

@@ -1,0 +1,57 @@
+ipex flag is deprecated, will be removed in Accelerate v1.10. From 2.7.0, PyTorch has all needed optimizations for Intel CPU and XPU.
+2025-07-29:00:52:25 INFO     [__main__:441] Selected Tasks: ['agieval_logiqa_en']
+2025-07-29:00:52:25 INFO     [evaluator:198] Setting random seed to 0 | Setting numpy seed to 1234 | Setting torch manual seed to 1234 | Setting fewshot manual seed to 1234
+2025-07-29:00:52:25 INFO     [evaluator:236] Initializing hf model, with arguments: {'pretrained': '/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/llama3-4bit-fp4-2025/checkpoint-9705'}
+2025-07-29:00:52:26 WARNING  [accelerate.utils.other:492] Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+2025-07-29:00:52:26 INFO     [models.huggingface:143] Using device 'cuda:0'
+2025-07-29:00:52:26 INFO     [models.huggingface:406] Model parallel was set to False, max memory was not set, and device map was set to {'': 'cuda:0'}
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/__main__.py", line 531, in <module>
+    cli_evaluate()
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/__main__.py", line 450, in cli_evaluate
+    results = evaluator.simple_evaluate(
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/utils.py", line 439, in _wrapper
+    return fn(*args, **kwargs)
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/evaluator.py", line 277, in simple_evaluate
+    task_dict = get_task_dict(
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/tasks/__init__.py", line 635, in get_task_dict
+    task_name_from_string_dict = task_manager.load_task_or_group(
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/tasks/__init__.py", line 426, in load_task_or_group
+    collections.ChainMap(
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/tasks/__init__.py", line 428, in <lambda>
+    lambda task: self._load_individual_task_or_group(task),
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/tasks/__init__.py", line 326, in _load_individual_task_or_group
+    return _load_task(task_config, task=name_or_config)
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/tasks/__init__.py", line 286, in _load_task
+    task_object = ConfigurableTask(config=config)
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/api/task.py", line 865, in __init__
+    self.download(self.config.dataset_kwargs)
+  File "/cluster/tufts/donatolab/cyen07/lm-evaluation-harness/lm_eval/api/task.py", line 993, in download
+    self.dataset = datasets.load_dataset(
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/site-packages/datasets/load.py", line 1392, in load_dataset
+    builder_instance = load_dataset_builder(
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/site-packages/datasets/load.py", line 1166, in load_dataset_builder
+    builder_instance: DatasetBuilder = builder_cls(
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/site-packages/datasets/builder.py", line 388, in __init__
+    with FileLock(lock_path):
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/site-packages/filelock/_api.py", line 297, in __enter__
+    self.acquire()
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/site-packages/filelock/_api.py", line 255, in acquire
+    self._acquire()
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/site-packages/filelock/_unix.py", line 39, in _acquire
+    fd = os.open(self.lock_file, open_flags, self._context.mode)
+OSError: [Errno 122] Disk quota exceeded: '/cluster/home/cyen07/.cache/huggingface/datasets/_cluster_home_cyen07_.cache_huggingface_datasets_hails___agieval-logiqa-en_default_0.0.0_e01aa0f040456cd8d58ee9986a58b64e26c1b782.lock'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/bin/accelerate", line 8, in <module>
+    sys.exit(main())
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/site-packages/accelerate/commands/launch.py", line 1199, in launch_command
+    simple_launcher(args)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/lib/python3.10/site-packages/accelerate/commands/launch.py", line 785, in simple_launcher
+    raise subprocess.CalledProcessError(returncode=process.returncode, cmd=cmd)
+subprocess.CalledProcessError: Command '['/cluster/tufts/donatolab/cyen07/conda/envs/yen_new/bin/python3.10', '-m', 'lm_eval', '--model', 'hf', '--model_args', 'pretrained=/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/llama3-4bit-fp4-2025/checkpoint-9705', '--num_fewshot', '3', '--device', 'cuda:0', '--batch_size', '1', '--tasks', 'agieval_logiqa_en', '--output_path', 'results/agieval_logiqa_en_4bit-fp4-2025.json']' returned non-zero exit status 1.

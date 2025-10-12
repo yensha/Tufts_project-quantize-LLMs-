@@ -1,0 +1,1060 @@
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'
+Traceback (most recent call last):
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 35, in <module>
+    main()
+  File "/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/pth_to_hf.py", line 30, in main
+    model.save_pretrained(args.save_dir)
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/transformers/modeling_utils.py", line 2578, in save_pretrained
+    model_to_save.generation_config._from_model_config
+  File "/cluster/tufts/donatolab/cyen07/conda/envs/yen_4/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1688, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'LlamaForCausalLM' object has no attribute 'generation_config'

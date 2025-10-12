@@ -1,0 +1,16 @@
+
+========================================
+   ARC25 Summary Statistics
+========================================
+[diagnostic] metrics in df: ['arc25', 'mmlu']
+🔼 Max   : 22.78% (qtype=unsigned, int_bits=6, frac_bits=0)
+🔽 Min   : 19.37% (qtype=afloat, int_bits=2, frac_bits=6)
+➖ Median: ~20.99% (closest → qtype=afloat, int_bits=1, frac_bits=2, value=20.99%)
+
+========================================
+   MMLU Summary Statistics
+========================================
+[diagnostic] metrics in df: ['arc25', 'mmlu']
+🔼 Max   : 27.38% (qtype=unsigned, int_bits=6, frac_bits=2)
+🔽 Min   : 22.92% (qtype=unsigned, int_bits=6, frac_bits=1)
+➖ Median: ~24.65% (closest → qtype=afloat, int_bits=4, frac_bits=1, value=24.65%)

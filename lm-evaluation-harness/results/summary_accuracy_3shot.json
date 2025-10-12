@@ -1,0 +1,15 @@
+{
+  "results": {
+    "agieval_aqua_rat": 0.2008,
+    "agieval_gaokao_english": 0.2614,
+    "agieval_logiqa_en": 0.2688,
+    "agieval_lsat_ar": 0.1696,
+    "agieval_lsat_lr": 0.2098,
+    "agieval_lsat_rc": 0.1822,
+    "agieval_math": 0.098,
+    "agieval_sat_en": 0.233,
+    "agieval_sat_en_without_passage": 0.1893,
+    "agieval_sat_math": 0.2909
+  },
+  "average_accuracy": 0.21038
+}

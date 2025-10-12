@@ -1,0 +1,6 @@
+hf (pretrained=/cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/llama3-4bit-fp4-2025/checkpoint-9705), gen_kwargs: (None), limit: None, num_fewshot: 3, batch_size: 1
+|     Tasks      |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|----------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|agieval_sat_math|      1|none  |     3|acc     |↑  |0.2818|±  |0.0304|
+|                |       |none  |     3|acc_norm|↑  |0.2318|±  |0.0285|
+

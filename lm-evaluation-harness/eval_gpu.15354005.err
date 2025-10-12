@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/cluster/home/cyen07/.local/bin/accelerate", line 3, in <module>
+    from accelerate.commands.accelerate_cli import main
+ModuleNotFoundError: No module named 'accelerate'
