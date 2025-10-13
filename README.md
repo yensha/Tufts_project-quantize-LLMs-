@@ -12,32 +12,11 @@ The project investigates **quantization**, **low-rank adaptation (LoRA)**, and *
 ### 🚀 Objectives
 - Reduce model size and memory footprint while maintaining accuracy.  
 - Evaluate **Post-Training Quantization (PTQ)**, **LoRA**, and **BitsAndBytes (BNB)** approaches.  
-- Benchmark model performance on **MMLU**, **ARC Challenge**, and **SQuADv2**.  
+- Benchmark model performance on **MMLU** and **ARC Challenge**.  
 - Design an optimized workflow for quantized inference.  
 - Prepare for **hardware deployment** using FPGA through MemSysExplorer.
 
 ---
-
-### 🧩 Project Structure
-```
-├── src/
-│   ├── quantization/        # PTQ, QAT, and Afloat quantization scripts
-│   ├── finetune/            # LoRA + BitsAndBytes fine-tuning
-│   ├── evaluation/          # lm-eval-harness benchmarking
-│   └── conversion/          # ONNX / Verilog export for FPGA
-│
-├── results/
-│   ├── mmlu_results.json
-│   ├── arc_results.json
-│   └── squad_v2_results.json
-│
-├── docs/
-│   ├── The_Optimization_of_LLMs_for_Execution_on_Edge_Report.docx
-│   └── presentation_slides.pptx
-│
-└── README.md
-```
-
 ---
 
 ### ⚙️ Environment Setup
@@ -52,23 +31,22 @@ conda activate edge_llm
 
 # Install dependencies
 pip install torch transformers bitsandbytes accelerate peft
-pip install git+https://github.com/EleutherAI/lm-evaluation-harness.git
-pip install git+https://github.com/TuftsECS/MemSysExplorer.git
 ```
 
 ---
 
 ### 🧪 Experiments and Evaluation
 
-1. **Quantization**
-   - Formats tested: `signed`, `unsigned`, `AdaptiveFloat (Afloat)`
-   - Workflow: PTQ → LoRA Integration → Evaluation
-   - Benchmarks: `MMLU`, `ARC`, `SQuADv2`
-
-2. **Fine-tuning**
+1. **Fine-tuning**
    - Implemented using **BNB + LoRA (4-bit)** for efficient gradient updates.
    - Evaluated using `lm-eval-harness` from [EleutherAI](https://github.com/EleutherAI/lm-evaluation-harness).
 
+2. **Quantization**
+   - Formats tested: `signed`, `unsigned`, `AdaptiveFloat (Afloat)`
+   - Workflow: PTQ → LoRA Integration → Evaluation
+   - Benchmarks: `MMLU`, `ARC`
+   - quantization using using [MemSysExplorer](https://github.com/TuftsECS/MemSysExplorer).
+     
 3. **Hardware Simulation**
    - Fault injection and bitstream testing using [MemSysExplorer](https://github.com/TuftsECS/MemSysExplorer).
    - Future steps include FPGA deployment and memory optimization.
