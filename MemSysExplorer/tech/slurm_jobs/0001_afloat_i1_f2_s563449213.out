@@ -1,0 +1,250 @@
+Passed argument batch_size = auto:1. Detecting largest batch size
+Determined largest batch size: 1
+hf (pretrained=/tmp/hf_faulted_20250825-214124_79h_t_02,dtype=auto), gen_kwargs: (None), limit: None, num_fewshot: 5, batch_size: auto (1)
+|                 Tasks                 |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|---------------------------------------|------:|------|-----:|------|---|-----:|---|-----:|
+|mmlu                                   |      2|none  |      |acc   |↑  |0.2433|±  |0.0036|
+| - humanities                          |      2|none  |      |acc   |↑  |0.2451|±  |0.0063|
+|  - formal_logic                       |      1|none  |     5|acc   |↑  |0.1984|±  |0.0357|
+|  - high_school_european_history       |      1|none  |     5|acc   |↑  |0.2424|±  |0.0335|
+|  - high_school_us_history             |      1|none  |     5|acc   |↑  |0.2353|±  |0.0298|
+|  - high_school_world_history          |      1|none  |     5|acc   |↑  |0.2616|±  |0.0286|
+|  - international_law                  |      1|none  |     5|acc   |↑  |0.2149|±  |0.0375|
+|  - jurisprudence                      |      1|none  |     5|acc   |↑  |0.2963|±  |0.0441|
+|  - logical_fallacies                  |      1|none  |     5|acc   |↑  |0.2454|±  |0.0338|
+|  - moral_disputes                     |      1|none  |     5|acc   |↑  |0.2572|±  |0.0235|
+|  - moral_scenarios                    |      1|none  |     5|acc   |↑  |0.2425|±  |0.0143|
+|  - philosophy                         |      1|none  |     5|acc   |↑  |0.2701|±  |0.0252|
+|  - prehistory                         |      1|none  |     5|acc   |↑  |0.2654|±  |0.0246|
+|  - professional_law                   |      1|none  |     5|acc   |↑  |0.2392|±  |0.0109|
+|  - world_religions                    |      1|none  |     5|acc   |↑  |0.2164|±  |0.0316|
+| - other                               |      2|none  |      |acc   |↑  |0.2601|±  |0.0078|
+|  - business_ethics                    |      1|none  |     5|acc   |↑  |0.2900|±  |0.0456|
+|  - clinical_knowledge                 |      1|none  |     5|acc   |↑  |0.2113|±  |0.0251|
+|  - college_medicine                   |      1|none  |     5|acc   |↑  |0.1908|±  |0.0300|
+|  - global_facts                       |      1|none  |     5|acc   |↑  |0.3100|±  |0.0465|
+|  - human_aging                        |      1|none  |     5|acc   |↑  |0.3767|±  |0.0325|
+|  - management                         |      1|none  |     5|acc   |↑  |0.2427|±  |0.0425|
+|  - marketing                          |      1|none  |     5|acc   |↑  |0.2564|±  |0.0286|
+|  - medical_genetics                   |      1|none  |     5|acc   |↑  |0.2500|±  |0.0435|
+|  - miscellaneous                      |      1|none  |     5|acc   |↑  |0.2874|±  |0.0162|
+|  - nutrition                          |      1|none  |     5|acc   |↑  |0.2288|±  |0.0241|
+|  - professional_accounting            |      1|none  |     5|acc   |↑  |0.2163|±  |0.0246|
+|  - professional_medicine              |      1|none  |     5|acc   |↑  |0.2022|±  |0.0244|
+|  - virology                           |      1|none  |     5|acc   |↑  |0.3253|±  |0.0365|
+| - social sciences                     |      2|none  |      |acc   |↑  |0.2343|±  |0.0076|
+|  - econometrics                       |      1|none  |     5|acc   |↑  |0.2807|±  |0.0423|
+|  - high_school_geography              |      1|none  |     5|acc   |↑  |0.2172|±  |0.0294|
+|  - high_school_government_and_politics|      1|none  |     5|acc   |↑  |0.2073|±  |0.0293|
+|  - high_school_macroeconomics         |      1|none  |     5|acc   |↑  |0.2205|±  |0.0210|
+|  - high_school_microeconomics         |      1|none  |     5|acc   |↑  |0.2311|±  |0.0274|
+|  - high_school_psychology             |      1|none  |     5|acc   |↑  |0.2367|±  |0.0182|
+|  - human_sexuality                    |      1|none  |     5|acc   |↑  |0.2290|±  |0.0369|
+|  - professional_psychology            |      1|none  |     5|acc   |↑  |0.2533|±  |0.0176|
+|  - public_relations                   |      1|none  |     5|acc   |↑  |0.3455|±  |0.0455|
+|  - security_studies                   |      1|none  |     5|acc   |↑  |0.1714|±  |0.0241|
+|  - sociology                          |      1|none  |     5|acc   |↑  |0.2488|±  |0.0306|
+|  - us_foreign_policy                  |      1|none  |     5|acc   |↑  |0.2100|±  |0.0409|
+| - stem                                |      2|none  |      |acc   |↑  |0.2328|±  |0.0075|
+|  - abstract_algebra                   |      1|none  |     5|acc   |↑  |0.2600|±  |0.0441|
+|  - anatomy                            |      1|none  |     5|acc   |↑  |0.2519|±  |0.0375|
+|  - astronomy                          |      1|none  |     5|acc   |↑  |0.1842|±  |0.0315|
+|  - college_biology                    |      1|none  |     5|acc   |↑  |0.3056|±  |0.0385|
+|  - college_chemistry                  |      1|none  |     5|acc   |↑  |0.2100|±  |0.0409|
+|  - college_computer_science           |      1|none  |     5|acc   |↑  |0.1500|±  |0.0359|
+|  - college_mathematics                |      1|none  |     5|acc   |↑  |0.2200|±  |0.0416|
+|  - college_physics                    |      1|none  |     5|acc   |↑  |0.1961|±  |0.0395|
+|  - computer_security                  |      1|none  |     5|acc   |↑  |0.2400|±  |0.0429|
+|  - conceptual_physics                 |      1|none  |     5|acc   |↑  |0.3106|±  |0.0303|
+|  - electrical_engineering             |      1|none  |     5|acc   |↑  |0.2552|±  |0.0363|
+|  - elementary_mathematics             |      1|none  |     5|acc   |↑  |0.2090|±  |0.0209|
+|  - high_school_biology                |      1|none  |     5|acc   |↑  |0.2419|±  |0.0244|
+|  - high_school_chemistry              |      1|none  |     5|acc   |↑  |0.2808|±  |0.0316|
+|  - high_school_computer_science       |      1|none  |     5|acc   |↑  |0.2300|±  |0.0423|
+|  - high_school_mathematics            |      1|none  |     5|acc   |↑  |0.2185|±  |0.0252|
+|  - high_school_physics                |      1|none  |     5|acc   |↑  |0.1987|±  |0.0326|
+|  - high_school_statistics             |      1|none  |     5|acc   |↑  |0.1620|±  |0.0251|
+|  - machine_learning                   |      1|none  |     5|acc   |↑  |0.2857|±  |0.0429|
+
+|      Groups      |Version|Filter|n-shot|Metric|   |Value |   |Stderr|
+|------------------|------:|------|------|------|---|-----:|---|-----:|
+|mmlu              |      2|none  |      |acc   |↑  |0.2433|±  |0.0036|
+| - humanities     |      2|none  |      |acc   |↑  |0.2451|±  |0.0063|
+| - other          |      2|none  |      |acc   |↑  |0.2601|±  |0.0078|
+| - social sciences|      2|none  |      |acc   |↑  |0.2343|±  |0.0076|
+| - stem           |      2|none  |      |acc   |↑  |0.2328|±  |0.0075|
+
+Passed argument batch_size = auto:1. Detecting largest batch size
+Determined largest batch size: 2
+hf (pretrained=/tmp/hf_faulted_20250825-214124_79h_t_02,dtype=auto), gen_kwargs: (None), limit: None, num_fewshot: 25, batch_size: auto (2)
+|    Tasks    |Version|Filter|n-shot| Metric |   |Value |   |Stderr|
+|-------------|------:|------|-----:|--------|---|-----:|---|-----:|
+|arc_challenge|      1|none  |    25|acc     |↑  |0.2099|±  |0.0119|
+|             |       |none  |    25|acc_norm|↑  |0.2739|±  |0.0130|
+
+Configuration valid: rep_conf capacity (3 bits) matches q_type width (3 bits).
+[FI] mem_model=rram_mlc seed=563449213 q_type=afloat params={'seed': 563449213, 'int_bits': 1, 'frac_bits': 2, 'q_type': 'afloat', 'rep_conf': array([8]), 'encode': 'dense'}
+Loading model class from /cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/model_def.py...
+Successfully imported model class from /cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/model_def.py
+Loading DNN model from /cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/merged_model_fp16/merged_model_fp16.pth...
+Loaded DNN model from /cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/merged_model_fp16/merged_model_fp16.pth. Model type: LlamaForCausalLM
+Using NVM model rram_mlc
+Number of generated faults: 876420
+Number of generated faults: 14049
+Number of generated faults: 3515
+Number of generated faults: 3582
+Number of generated faults: 14046
+Number of generated faults: 56202
+Number of generated faults: 56175
+Number of generated faults: 56173
+Number of generated faults: 10
+Number of generated faults: 12
+Number of generated faults: 14122
+Number of generated faults: 3616
+Number of generated faults: 3584
+Number of generated faults: 14044
+Number of generated faults: 56202
+Number of generated faults: 120230
+Number of generated faults: 56199
+Number of generated faults: 10
+Number of generated faults: 9
+Number of generated faults: 14032
+Number of generated faults: 3507
+Number of generated faults: 3682
+Number of generated faults: 14047
+Number of generated faults: 56067
+Number of generated faults: 56159
+Number of generated faults: 56167
+Number of generated faults: 9
+Number of generated faults: 13
+Number of generated faults: 14104
+Number of generated faults: 3576
+Number of generated faults: 3509
+Number of generated faults: 14075
+Number of generated faults: 56081
+Number of generated faults: 56169
+Number of generated faults: 56190
+Number of generated faults: 12
+Number of generated faults: 13
+Number of generated faults: 14105
+Number of generated faults: 3561
+Number of generated faults: 3799
+Number of generated faults: 14045
+Number of generated faults: 55940
+Number of generated faults: 56189
+Number of generated faults: 56182
+Number of generated faults: 12
+Number of generated faults: 13
+Number of generated faults: 14042
+Number of generated faults: 7513
+Number of generated faults: 3504
+Number of generated faults: 14042
+Number of generated faults: 56005
+Number of generated faults: 56176
+Number of generated faults: 56198
+Number of generated faults: 9
+Number of generated faults: 13
+Number of generated faults: 14888
+Number of generated faults: 3590
+Number of generated faults: 3507
+Number of generated faults: 14047
+Number of generated faults: 56028
+Number of generated faults: 56181
+Number of generated faults: 56188
+Number of generated faults: 12
+Number of generated faults: 13
+Number of generated faults: 14122
+Number of generated faults: 3580
+Number of generated faults: 3824
+Number of generated faults: 14041
+Number of generated faults: 56088
+Number of generated faults: 56421
+Number of generated faults: 56167
+Number of generated faults: 9
+Number of generated faults: 13
+Number of generated faults: 14070
+Number of generated faults: 3511
+Number of generated faults: 3755
+Number of generated faults: 14047
+Number of generated faults: 56013
+Number of generated faults: 56191
+Number of generated faults: 56170
+Number of generated faults: 9
+Number of generated faults: 9
+Number of generated faults: 14176
+Number of generated faults: 3561
+Number of generated faults: 3515
+Number of generated faults: 14040
+Number of generated faults: 55940
+Number of generated faults: 56174
+Number of generated faults: 56169
+Number of generated faults: 9
+Number of generated faults: 10
+Number of generated faults: 14116
+Number of generated faults: 3557
+Number of generated faults: 3514
+Number of generated faults: 14031
+Number of generated faults: 56109
+Number of generated faults: 56159
+Number of generated faults: 56197
+Number of generated faults: 9
+Number of generated faults: 12
+Number of generated faults: 14081
+Number of generated faults: 3574
+Number of generated faults: 3509
+Number of generated faults: 14053
+Number of generated faults: 56137
+Number of generated faults: 56184
+Number of generated faults: 56177
+Number of generated faults: 12
+Number of generated faults: 12
+Number of generated faults: 14099
+Number of generated faults: 3509
+Number of generated faults: 3518
+Number of generated faults: 14044
+Number of generated faults: 56149
+Number of generated faults: 56161
+Number of generated faults: 56183
+Number of generated faults: 9
+Number of generated faults: 12
+Number of generated faults: 14091
+Number of generated faults: 3512
+Number of generated faults: 3552
+Number of generated faults: 14043
+Number of generated faults: 56098
+Number of generated faults: 56176
+Number of generated faults: 56167
+Number of generated faults: 9
+Number of generated faults: 12
+Number of generated faults: 14112
+Number of generated faults: 3511
+Number of generated faults: 3518
+Number of generated faults: 14044
+Number of generated faults: 56050
+Number of generated faults: 56182
+Number of generated faults: 56180
+Number of generated faults: 9
+Number of generated faults: 12
+Number of generated faults: 14112
+Number of generated faults: 3537
+Number of generated faults: 3514
+Number of generated faults: 14040
+Number of generated faults: 56109
+Number of generated faults: 120240
+Number of generated faults: 56181
+Number of generated faults: 9
+Number of generated faults: 12
+Number of generated faults: 12
+[FI] Fault injection complete.
+[FI] All parameters finite.
+[MERGE] Copied faulty weights into your base model instance.
+[TMP] Using ephemeral HF dir: /tmp/hf_faulted_20250825-214124_79h_t_02
+[SAVE] Saving HF model to: /tmp/hf_faulted_20250825-214124_79h_t_02  (safe_serialization=False)
+[SAVE] HF model saved OK at: /tmp/hf_faulted_20250825-214124_79h_t_02
+
+[LM-EVAL] Running: accelerate launch -m lm_eval --model hf --model_args pretrained=/tmp/hf_faulted_20250825-214124_79h_t_02,dtype=auto --tasks mmlu --num_fewshot 5 --device cuda:0 --batch_size auto --output_path /cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/eval_jsons/afloat_i1_f2_s563449213_mmlu5.json
+[LM-EVAL] Done -> /cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/eval_jsons/afloat_i1_f2_s563449213_mmlu5.json
+
+[LM-EVAL] Running: accelerate launch -m lm_eval --model hf --model_args pretrained=/tmp/hf_faulted_20250825-214124_79h_t_02,dtype=auto --tasks arc_challenge --num_fewshot 25 --device cuda:0 --batch_size auto --output_path /cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/eval_jsons/afloat_i1_f2_s563449213_arc25.json
+[LM-EVAL] Done -> /cluster/tufts/donatolab/cyen07/Llama-3.2-1B_example/eval_jsons/afloat_i1_f2_s563449213_arc25.json
+[CLEANUP] Removed ephemeral dir: /tmp/hf_faulted_20250825-214124_79h_t_02

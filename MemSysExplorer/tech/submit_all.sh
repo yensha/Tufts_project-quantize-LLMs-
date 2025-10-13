@@ -1,0 +1,13 @@
+#!/bin/bash
+
+
+sbatch slurm_jobs/0132_signed_i8_f0_s795790382.sh
+
+sbatch slurm_jobs/0118_signed_i2_f5_s832107350.sh
+sbatch slurm_jobs/0124_signed_i0_f8_s288910699.sh
+sbatch slurm_jobs/0125_signed_i1_f7_s1591830789.sh
+sbatch slurm_jobs/0126_signed_i2_f6_s1459008949.sh
+
+sbatch slurm_jobs/0251_unsigned_i1_f8_s1952055776.sh
+sbatch slurm_jobs/0252_unsigned_i2_f7_s818432019.sh
+sbatch slurm_jobs/0253_unsigned_i3_f6_s425726363.sh
